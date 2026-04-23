@@ -1,10 +1,6 @@
 ---
 name: weekly-report-local-notes
-description: Generate a Chinese weekly report draft from a local folder of exported notes when the user asks to read local notes, scan a notes directory, summarize this week's work, or draft a weekly report based on local files. Use this for note folders on the user's machine, especially Markdown, TXT, or JSON note exports.
-allowed-tools:
-  - Bash
-  - Read
-  - Write
+description: 当用户要求根据本地笔记、本地导出的会议记录或本周文件夹内容生成中文周报初稿时触发。适用于扫描本地 Markdown、TXT、JSON 笔记并整理本周工作总结的场景。触发词包括：生成周报、根据本地笔记写周报、扫描本地目录整理周报、本周总结。
 ---
 
 # Weekly Report from Local Notes
